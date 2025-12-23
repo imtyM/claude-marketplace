@@ -1,0 +1,13 @@
+{
+  "name": "imtiaz-marketplace",
+  "owner": {
+    "name": "imtyM"
+  },
+  "plugins": [
+    {
+      "name": "react-core",
+      "source": "./react-core",
+      "description": "Core react components and utilities."
+    }
+  ]
+}
