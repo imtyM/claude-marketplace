@@ -24,6 +24,7 @@ When you create or updated react code - refactor and clean with the following ru
   absolute sense. More about types later.
 - React19 is probably used in the project, so you don't need to use useMemo,
   useCallback.
+- try to avoid useEffect. Most of he time you do without it.
 
 ### Components
 

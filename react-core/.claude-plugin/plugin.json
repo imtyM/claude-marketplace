@@ -1,7 +1,7 @@
 {
   "name": "react-core",
   "description": "Core react plugin, has the basics to work in react projects",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "author": {
     "name": "Imtiaz"
   }
